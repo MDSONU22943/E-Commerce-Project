@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+a{
+    transition: all linear 0.2s;
+    -webkit-transition: all linear 0.2s;
+    -moz-transition: all linear 0.2s;
+    -ms-transition: all linear 0.2s;
+    -o-transition: all linear 0.2s;
+}
+a:hover{
+    color:tomato;
+    scale: 0.9;
+}
+a:active{
+    scale: 0.8;
+    
+}
